@@ -4,7 +4,7 @@
 
 I build fast, reliable web and mobile apps with React, Next.js, TypeScript and Node.js. I lead the team building [Kumva](https://kumva.io/)'s Farm Smarter platform, which turns sensor and farm data into clear advice for poultry farmers. I care about clean code, apps that work on weak connections, and helping the people I work with grow.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nestorngabonziza.com-1A5F7A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.nestorngabonziza.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nestorngabonziza.com-1A5F7A?style=flat-square&logo=googlechrome&logoColor=white)](https://nestorngabonziza.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nestor_Ngabonziza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nestor-ngabonziza-5a6767155/)
 [![Email](https://img.shields.io/badge/Email-ngabonest%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ngabonest@gmail.com)
 [![Codewars](https://www.codewars.com/users/Ngabonziza/badges/micro)](https://www.codewars.com/users/Ngabonziza)
